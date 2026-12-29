@@ -42,7 +42,7 @@
 *個人專案 | 2026年*  
 - 開發一個基於 FastAPI 的常駐型 Web 觸發服務，設計多組 API 端點並結合 `BackgroundTasks` 非同步機制，避免耗時的爬蟲與運算任務造成 HTTP 請求超時。
 - 採用「策略獨立資料夾」模組化架構，將盤中 5 分 K 高頻監控（分形反轉、即時爆量）、單次突破掃描與盤後法人籌碼總結獨立封裝，方便單獨測試與擴充。
-- 整合 Discord Webhook 自動化通知與動態端口（`$PORT`）適配機制，成功部署於 Render 雲端平台實現全自動選股訊號推播。
+- 整合 Discord Webhook 自動化通知，成功部署於 Render 雲端平台實現全自動選股訊號推播。
 
 
 ## 我的 GitHub 統計數據 <img src="https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width="35px"> 

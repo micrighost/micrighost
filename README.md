@@ -1,54 +1,58 @@
-# Hi! <img src="https://media.giphy.com/media/l3AzYLeRN2QCfnxY1c/giphy.gif?cid=790b7611q2968v6vcdk2rjr60ee12u1w8n0epl5v8q77n9ej&ep=v1_stickers_search&rid=giphy.gif&ct=s" width="50px"> 
+# Hi there, I'm Deemo! <img src="https://media.giphy.com/media/l3AzYLeRN2QCfnxY1c/giphy.gif?cid=790b7611q2968v6vcdk2rjr60ee12u1w8n0epl5v8q77n9ej&ep=v1_stickers_search&rid=giphy.gif&ct=s" width="45px">
 
-很高興認識你！  
-我是 **Deemo**，這裡分享我過去使用 TensorFlow 開發的一些股票預測作品，以及我用 MQL5 開發的外匯策略和分析。歡迎有興趣的朋友交流討論！
+專注於 **台股量化交易策略研發**、**統計回測驗證** 與 **雲端自動化排程系統** 的 Python 開發者。  
+致力於將交易邏輯轉化為模組化、可驗證且全自動運行的軟體架構。
 
-## 我的經歷 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWVweDlqOGNwZ2UwanBsdWs3YmVlanRjYWZ6amtjcnRwMWx3dDFsdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WpZGFXIhPgohr6lLaG/giphy.webp" width="20px">
+---
 
-### **專業摘要**
+### 🛠️ Tech Stack & Tools
 
-具備扎實的 Python 開發經驗，專注於金融數據分析和機器學習。熟悉使用 PostgreSQL 數據庫進行數據提取和處理，並能夠運用 Keras 構建和訓練神經網絡模型。擅長於開發和實現交易策略，能夠從歷史數據中提取有價值的見解並進行預測。同時也有開發過聊天機器人的經驗，擅長使用 Flask 框架構建 Web 應用，並能夠整合各種 API 以實現高效的數據處理和用戶互動，具備良好的問題解決能力和團隊合作精神，致力於開發創新的技術和解決方案。
+**Quant & Data Analysis**  
+![Python](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+![VectorBT](https://shields.io)
+![TensorFlow](https://shields.io)
+![MQL5](https://shields.io)
 
-### **技術技能**
+**Backend, Web & Automation**  
+![FastAPI](https://shields.io)
+![Streamlit](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Discord](https://shields.io)
+![Render](https://shields.io)
 
-- **程式語言**：Python, SQL, MQL5
-- **數據庫**：PostgreSQL
-- **數據處理**：Pandas, NumPy
-- **機器學習**：Keras, TensorFlow
-- **數據可視化**：Matplotlib
-- **環境管理**：使用 `.env` 文件管理環境變數
-- **工具與框架**：Git, Jupyter Notebook, Flask, LINE Bot SDK
+---
 
-### **專案經驗**
+### 🚀 Featured Projects
 
-**LINE 聊天機器人系統**  
-*個人專案 | 2024年*  
-- 開發了一個基於 Flask 的 LINE 聊天機器人，提供股票查詢、聊天互動及智能預測功能。
-- 整合 LINE Bot SDK v3，能夠處理用戶的各種請求，並根據用戶輸入提供即時回應。
-- 實現防鎖死機制，確保用戶在等待回應時不會重複發送訊息。
+#### 1. 📈 DC Web Trigger — 台股自動化掃描與 Discord 推播系統
+*架構設計 | FastAPI • BackgroundTasks • FinMind / yfinance • Discord Webhook*
+- 建構常駐型 Web 觸發中心，透過 RESTful API 端點非同步執行盤中 5 分 K 高頻監控、單次突發突破掃描與盤後法人籌碼總結。
+- 採用策略獨立模組化架構，整合多種量價動能與分形反轉邏輯，並部署於 Render 雲端平台實現自動化訊號推播。
 
-**股票數據分析預測系統**  
-*個人專案 | 2024年*  
-- 開發了一個基於 Python 的股票數據分析系統，能夠從 PostgreSQL 數據庫中提取股票數據，並進行 K 棒型態判斷。
-- 使用 `psycopg2` 連接 PostgreSQL 數據庫，並利用 Pandas 處理數據，計算漲跌幅及其百分比變化。
-- 構建了一個神經網絡模型，使用 Keras 訓練模型以預測股票的漲跌趨勢，並使用 Matplotlib 繪製模型準確率圖表。
-- 實現了 K 棒型態的判斷邏輯，能夠識別多種 K 棒型態（如大陽線、大陰線、十字線等），並將結果存儲於數據框中。
+#### 2. 🎲 趨勢純度與蒙地卡羅排列檢定回測系統 (Monte Carlo Backtester)
+*量化驗證 | Streamlit • yfinance • Statistical Testing • Interactive Charts*
+- 開發互動式 Web 回測平台，針對台股（如 2330）執行雙均線多空策略回測，並完整視覺化每根 K 棒與進出場損益明細。
+- 引入 **蒙地卡羅排列檢定（Monte Carlo Permutation Test）**，透過隨機打亂價格序列驗證策略的「趨勢純度」，有效過濾隨機漫步（Random Walk）造成的過度擬合假象。
 
-**小箱型策略交易系統**  
-*個人專案 | 2024年*  
-- 設計並實現了一個基於小箱型策略的交易系統，能夠根據市場數據自動生成交易信號。
-- 使用 Python 編寫交易邏輯，並整合技術指標以提高交易決策的準確性。
-- 實現了策略回測功能，能夠評估策略在歷史數據上的表現，並進行優化。
+#### 3. 🏦 外資籌碼動能雙均線交易系統
+*籌碼量化 | FinMind API • vectorbt • Plotly*
+- 串接 FinMind 法人買賣超數據，計算外資籌碼的 5MA / 20MA 黃金與死亡交叉訊號，結合 `vectorbt` 進行高效率向量化回測。
+- 整合 Plotly 打造類 TradingView 的互動式雙圖層看盤介面，精準對齊價量與籌碼轉折點。
 
-## 我的 GitHub 統計數據 <img src="https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width="35px"> 
-<div>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=micrighost&langs_count=10&show_icons=true&locale=zh-tw&layout=compact&theme=dark" alt="Gift's language" style="width: auto; height: auto;" />
-</div>
+---
 
-## 我的 GitHub 訪客數據 <img src="https://media1.giphy.com/media/47rD4FjGW0KFDM1WAE/200.webp?cid=790b7611bbf43majnm2cwujqtm2d6dha6medpapxnddb7loi&ep=v1_stickers_search&rid=200.webp&ct=s" width="50px"> 
-![Visitor Count](https://profileviews.blueorbitdevs.workers.dev/?username=micrighost&label=VISITORS&style=flat-square)
+### 📊 GitHub Stats <img src="https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width="30px">
 
+<p align="left">
+  <img src="https://vercel.app" alt="Top Languages" />
+</p>
 
-### 📫 如何聯絡我:
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F.svg?logo=instagram&logoColor=white)](https://www.instagram.com/deemo9067/profilecard)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:micrighost@gmail.com)
+---
+
+### 📫 Connect with Me <img src="https://media1.giphy.com/media/47rD4FjGW0KFDM1WAE/200.webp?cid=790b7611bbf43majnm2cwujqtm2d6dha6medpapxnddb7loi&ep=v1_stickers_search&rid=200.webp&ct=s" width="40px">
+
+[![Instagram](https://shields.io)](https://www.instagram.com/deemo9067/profilecard)
+[![Gmail](https://shields.io)](mailto:micrighost@gmail.com)
+![Visitor Count](https://workers.dev)
